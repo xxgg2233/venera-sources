@@ -1,0 +1,92 @@
+[
+  {
+    "name": "爱国漫",
+    "filename": "sources/aiguoman.js",
+    "version": "1.0.0",
+    "description": "爱国漫（www.aiguoman.com）"
+  },
+  {
+    "name": "Asura Scans",
+    "filename": "sources/asurascans.js",
+    "version": "1.0.0",
+    "description": "Asura Scans（asurascans.com）"
+  },
+  {
+    "name": "Comick",
+    "filename": "sources/comickdev.js",
+    "version": "1.0.0",
+    "description": "Comick（comick.dev）"
+  },
+  {
+    "name": "漫畫狗",
+    "filename": "sources/dogemanga.js",
+    "version": "1.1.1",
+    "description": "漫畫狗"
+  },
+  {
+    "name": "瓜子漫画",
+    "filename": "sources/guazimanhua.js",
+    "version": "1.0.1",
+    "description": "瓜子漫画"
+  },
+  {
+    "name": "嬉皮漫畫",
+    "filename": "sources/hipmh.js",
+    "version": "1.0.1",
+    "description": "嬉皮漫畫（m.hipmh.com）"
+  },
+  {
+    "name": "Komiic",
+    "filename": "sources/komiic.js",
+    "version": "1.0.0",
+    "description": "Komiic（komiic.cc）"
+  },
+  {
+    "name": "蜡笔漫画",
+    "filename": "sources/labimanhua.js",
+    "version": "1.0.1",
+    "description": "蜡笔漫画"
+  },
+  {
+    "name": "来漫画",
+    "filename": "sources/lmanhua.js",
+    "version": "1.0.1",
+    "description": "来漫画（lmanhua.com）"
+  },
+  {
+    "name": "漫画号",
+    "filename": "sources/manhuahao.js",
+    "version": "1.0.1",
+    "description": "漫画号"
+  },
+  {
+    "name": "漫画鱼",
+    "filename": "sources/manhuayu88.js",
+    "version": "1.0.1",
+    "description": "漫画鱼（www.manhuayu88.com）"
+  },
+  {
+    "name": "RealmRead",
+    "filename": "sources/realmread.js",
+    "version": "1.0.0",
+    "description": "RealmRead（www.realmread.com）"
+  },
+  {
+    "name": "如漫画",
+    "filename": "sources/rumanhua2.js",
+    "version": "1.0.0",
+    "description": "如漫画（m.rumanhua2.com）"
+  },
+  {
+    "name": "土豆漫画",
+    "filename": "sources/tudoumh.js",
+    "version": "1.0.1",
+    "description": "土豆漫画（www.tudoumh.com）"
+  },
+  {
+    "name": "小爱漫画",
+    "filename": "sources/xiaoaimanhua.js",
+    "version": "1.0.1",
+    "description": "小爱漫画（www.xiaoaimanhua.com）"
+  }
+]
