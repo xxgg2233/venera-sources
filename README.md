@@ -8,10 +8,10 @@
 Venera → 图源 → 右上角 `+` → 输入本仓库 `index.json` 的地址：
 
 ```
-https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main/index.json
+https://raw.githubusercontent.com/xxgg2233/venera-sources/main/index.json
 ```
 
-（也可以直接用 jsDelivr 镜像：`https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/index.json`）
+（也可以直接用 jsDelivr 镜像：`https://cdn.jsdelivr.net/gh/xxgg2233/venera-sources@main/index.json`）
 
 ## 源列表
 
